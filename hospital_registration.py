@@ -11,7 +11,7 @@ import requests
 
 def printf(*args):
     """
-    格式化打印
+    格式化打印 test code scanning
     :param args: list
     :return: None
     """
