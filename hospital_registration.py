@@ -14,6 +14,7 @@ def printf(*args):
     格式化打印 test code scanning
     :param args: list
     :return: None
+    同期
     """
     width = [5, 25, 50, 10, 10]
 
